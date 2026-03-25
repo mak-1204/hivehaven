@@ -23,12 +23,12 @@ export function Hero() {
           </span>
           
           <h1 className="text-5xl lg:text-8xl font-headline font-bold leading-[1.1] tracking-tight text-offwhite">
-            We Build Spaces <br className="hidden lg:block" />
-            <span className="text-orange">Worth Living In</span>
+            Better Quality. <br className="hidden lg:block" />
+            <span className="text-orange">Lower Costs.</span>
           </h1>
           
           <p className="text-lg lg:text-2xl text-offwhite/70 max-w-2xl mx-auto font-body leading-relaxed">
-            Expert tile fitting & interior construction — delivered with precision and care to transform your house into a haven.
+            Expert tile fitting & interior construction — delivered with premium precision at prices you can afford. We build spaces worth living in.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">

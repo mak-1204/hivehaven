@@ -3,33 +3,33 @@ import { CheckCircle2, ShieldCheck, Clock, Award, Users, Search } from "lucide-r
 const reasons = [
   {
     icon: <Award className="h-6 w-6" />,
-    title: "Quality Workmanship",
-    description: "Every tile is placed with artistic care and technical precision.",
+    title: "Unmatched Quality",
+    description: "Every tile is placed with artistic care and technical precision using the best materials.",
   },
   {
     icon: <Clock className="h-6 w-6" />,
-    title: "On-Time Delivery",
-    description: "We value your time and stick to our project timelines strictly.",
+    title: "Best Prices",
+    description: "We provide premium interior solutions at the most competitive low costs in the district.",
   },
   {
     icon: <Search className="h-6 w-6" />,
     title: "Free Site Visit",
-    description: "Initial consultation and measurements at no cost to you.",
+    description: "Initial consultation and measurements at no cost to you — no commitment needed.",
   },
   {
     icon: <ShieldCheck className="h-6 w-6" />,
     title: "Clean Execution",
-    description: "Minimal disturbance and thorough cleaning after work.",
+    description: "Minimal disturbance and thorough cleaning after work is completed.",
   },
   {
     icon: <Users className="h-6 w-6" />,
     title: "Local Experts",
-    description: "Deeply rooted in Ambur, Chennai & Katpadi for over 5 years.",
+    description: "Deeply rooted in Ambur, Chennai & Katpadi with over 5 years of local trust.",
   },
   {
     icon: <CheckCircle2 className="h-6 w-6" />,
     title: "50+ Happy Families",
-    description: "A legacy of trust and satisfied homeowners in the region.",
+    description: "A growing legacy of satisfied homeowners who value quality and affordability.",
   },
 ];
 
