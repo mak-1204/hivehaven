@@ -95,7 +95,7 @@ export function Hero() {
       <div className="flex-1 flex flex-col items-center justify-center px-4 md:px-8 lg:px-16 pt-32 pb-20 text-center relative z-20">
         <div className="max-w-4xl mx-auto space-y-6 lg:space-y-8 animate-in fade-in slide-in-from-bottom-8 duration-1000">
           <span className="inline-block text-[10px] lg:text-sm font-bold tracking-[0.2em] text-orange uppercase">
-            Ambur, Chennai & Katpadi, Tamil Nadu
+            Ambur, Chennai & Katpadi
           </span>
           
           <h1 className="text-4xl md:text-5xl lg:text-7xl xl:text-8xl font-headline font-bold leading-[1.1] tracking-tight text-white">
