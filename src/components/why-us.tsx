@@ -28,7 +28,7 @@ const reasons = [
   },
   {
     icon: <CheckCircle2 className="h-6 w-6" />,
-    title: "500+ Happy Families",
+    title: "50+ Happy Families",
     description: "A legacy of trust and satisfied homeowners in the region.",
   },
 ];

@@ -4,7 +4,7 @@ import { Phone } from "lucide-react";
 
 export function Hero() {
   const stats = [
-    { label: "500+ Projects Completed" },
+    { label: "50+ Projects Completed" },
     { label: "5+ Years Experience" },
     { label: "Ambur, Chennai & Katpadi" },
     { label: "Free Site Visit" },
