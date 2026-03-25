@@ -1,12 +1,30 @@
 
+"use client";
+
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import Image from "next/image";
 import { Phone } from "lucide-react";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { cn } from "@/lib/utils";
+
+const carouselImages = [
+  "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600",
+  "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=1600",
+  "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1600",
+  "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600",
+  "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600",
+];
 
 export function Hero() {
-  const heroImage = PlaceHolderImages.find(img => img.id === "hero-bg");
+  const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrentIndex((prev) => (prev + 1) % carouselImages.length);
+    }, 4000);
+    return () => clearInterval(timer);
+  }, []);
 
   const stats = [
     { label: "50+ Projects Completed" },
@@ -17,27 +35,35 @@ export function Hero() {
 
   return (
     <section id="home" className="relative min-h-screen flex flex-col bg-maroon text-white overflow-hidden">
-      {/* Background Image */}
-      {heroImage && (
-        <div className="absolute inset-0 z-0">
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            priority
-            className="object-cover"
-            data-ai-hint={heroImage.imageHint}
-          />
-          {/* Dark Gradient Overlay for Readability */}
-          <div className="absolute inset-0 bg-gradient-to-b from-maroon/90 via-maroon/70 to-maroon/90" />
-        </div>
-      )}
+      {/* Background Carousel */}
+      <div className="absolute inset-0 z-0">
+        {carouselImages.map((src, index) => (
+          <div
+            key={src}
+            className={cn(
+              "absolute inset-0 transition-opacity duration-1000 ease-in-out",
+              index === currentIndex ? "opacity-100" : "opacity-0"
+            )}
+          >
+            <Image
+              src={src}
+              alt={`Slide ${index + 1}`}
+              fill
+              priority={index === 0}
+              className="object-cover"
+              sizes="100vw"
+            />
+          </div>
+        ))}
+        {/* Dark Overlay (rgba(30, 5, 5, 0.65)) */}
+        <div className="absolute inset-0 bg-[#1E0505]/65 z-10" />
+      </div>
       
       {/* Background Pattern Overlay */}
-      <div className="absolute inset-0 honeycomb-pattern pointer-events-none opacity-10 z-[1]" />
+      <div className="absolute inset-0 honeycomb-pattern pointer-events-none opacity-5 z-[11]" />
       
       {/* Main Content */}
-      <div className="flex-1 flex flex-col items-center justify-center px-4 md:px-8 lg:px-16 pt-32 pb-20 text-center relative z-10">
+      <div className="flex-1 flex flex-col items-center justify-center px-4 md:px-8 lg:px-16 pt-32 pb-20 text-center relative z-20">
         <div className="max-w-4xl mx-auto space-y-6 lg:space-y-8 animate-in fade-in slide-in-from-bottom-8 duration-1000">
           <span className="inline-block text-[10px] lg:text-sm font-bold tracking-[0.2em] text-orange uppercase">
             Ambur, Chennai & Katpadi, Tamil Nadu
@@ -76,15 +102,16 @@ export function Hero() {
       </div>
 
       {/* Stats Strip */}
-      <div className="bg-maroon/80 backdrop-blur-sm border-t border-white/5 py-8 lg:py-12 relative z-10">
+      <div className="bg-maroon/80 backdrop-blur-sm border-t border-white/5 py-8 lg:py-12 relative z-20">
         <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {stats.map((stat, index) => (
               <div
                 key={stat.label}
-                className={`flex flex-col items-center justify-center px-2 ${
-                  index !== stats.length - 1 ? "lg:border-r lg:border-orange/30" : ""
-                }`}
+                className={cn(
+                  "flex flex-col items-center justify-center px-2",
+                  index !== stats.length - 1 && "lg:border-r lg:border-orange/30"
+                )}
               >
                 <p className="text-[10px] md:text-xs lg:text-base font-medium text-white/90 uppercase tracking-widest text-center leading-tight">
                   {stat.label}
