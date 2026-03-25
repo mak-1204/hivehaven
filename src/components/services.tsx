@@ -1,0 +1,65 @@
+
+import { ArrowRight } from "lucide-react";
+import { cn } from "@/lib/utils";
+
+const services = [
+  {
+    title: "Floor Tile Fitting",
+    description: "Flawless installation for living rooms, bedrooms, and halls with laser-level precision.",
+  },
+  {
+    title: "Wall Tile Fitting",
+    description: "Decorative and functional wall cladding that elevates the aesthetics of any room.",
+  },
+  {
+    title: "Bathroom Tiling",
+    description: "Waterproof, non-slip solutions for modern bathrooms and utility areas.",
+  },
+  {
+    title: "Outdoor & Parking Tiles",
+    description: "Heavy-duty tiling designed to withstand weather and vehicle pressure.",
+  },
+];
+
+export function Services() {
+  return (
+    <section id="services" className="py-24 lg:py-32 bg-offwhite">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="space-y-4 mb-16">
+          <span className="text-orange font-bold text-sm tracking-widest uppercase">
+            What We Do
+          </span>
+          <h2 className="text-4xl lg:text-6xl font-headline font-bold text-maroon">
+            Tile Fitting, Done Right
+          </h2>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {services.map((service) => (
+            <div
+              key={service.title}
+              className={cn(
+                "group relative bg-white p-8 lg:p-10 border-t-4 border-orange shadow-sm transition-all duration-300",
+                "hover:bg-maroon hover:shadow-2xl"
+              )}
+            >
+              <div className="space-y-4">
+                <h3 className="text-2xl font-headline font-bold text-maroon group-hover:text-white transition-colors">
+                  {service.title}
+                </h3>
+                <p className="text-muted-foreground group-hover:text-white/70 transition-colors leading-relaxed">
+                  {service.description}
+                </p>
+              </div>
+              <div className="mt-8 flex justify-end">
+                <div className="w-10 h-10 rounded-full border border-orange flex items-center justify-center text-orange group-hover:bg-orange group-hover:text-white transition-all">
+                  <ArrowRight className="h-5 w-5" />
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

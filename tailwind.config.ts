@@ -1,3 +1,4 @@
+
 import type {Config} from 'tailwindcss';
 
 export default {
@@ -10,13 +11,29 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['DM Sans', 'sans-serif'],
+        headline: ['Cormorant Garamond', 'serif'],
         code: ['monospace'],
       },
       colors: {
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
+        maroon: {
+          DEFAULT: '#2C0A0A',
+          lighter: '#3D1414',
+        },
+        orange: {
+          DEFAULT: '#F47C1A',
+        },
+        amber: {
+          DEFAULT: '#E8A020',
+        },
+        teal: {
+          DEFAULT: '#2E6B5E',
+        },
+        offwhite: {
+          DEFAULT: '#FFF8F0',
+        },
         card: {
           DEFAULT: 'hsl(var(--card))',
           foreground: 'hsl(var(--card-foreground))',
