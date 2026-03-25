@@ -36,18 +36,6 @@
       "description": "Kitchen Backsplash — Tirupathur",
       "imageUrl": "https://picsum.photos/seed/104/800/600",
       "imageHint": "kitchen tiles"
-    },
-    {
-      "id": "project-5",
-      "description": "Living Room Transformation — Chennai",
-      "imageUrl": "https://picsum.photos/seed/105/800/600",
-      "imageHint": "interior design"
-    },
-    {
-      "id": "project-6",
-      "description": "Commercial Space — Vellore",
-      "imageUrl": "https://picsum.photos/seed/106/800/600",
-      "imageHint": "office interior"
     }
   ]
 }
