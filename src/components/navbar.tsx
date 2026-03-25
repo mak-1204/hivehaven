@@ -1,8 +1,8 @@
-
 "use client";
 
 import * as React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
@@ -37,11 +37,16 @@ export function Navbar() {
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <Link href="#home" className="flex items-center gap-2 group">
-          <div className="w-8 h-8 bg-orange rounded-sm flex items-center justify-center text-white font-bold text-xl">H</div>
-          <span className="font-headline text-2xl font-bold text-white tracking-tight group-hover:text-orange transition-colors">
-            hive haven
-          </span>
+        <Link href="#home" className="flex items-center group">
+          <Image 
+            src="/logo 22.png" 
+            alt="Hive Haven" 
+            height={52} 
+            width={180}
+            style={{ height: '52px', width: 'auto' }}
+            className="object-contain"
+            priority
+          />
         </Link>
 
         {/* Desktop Navigation */}

@@ -1,5 +1,5 @@
-
 import Link from "next/link";
+import Image from "next/image";
 
 export function Footer() {
   return (
@@ -7,11 +7,15 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-24 mb-16">
           <div className="space-y-6">
-            <Link href="#home" className="flex items-center gap-2 group">
-              <div className="w-8 h-8 bg-orange rounded-sm flex items-center justify-center text-white font-bold text-xl">H</div>
-              <span className="font-headline text-3xl font-bold text-white">
-                hive haven
-              </span>
+            <Link href="#home" className="flex items-center group">
+              <Image 
+                src="/logo 22.png" 
+                alt="Hive Haven" 
+                height={48} 
+                width={160}
+                style={{ height: '48px', width: 'auto' }}
+                className="object-contain"
+              />
             </Link>
             <p className="text-lg leading-relaxed max-w-sm">
               Providing premium tiling and interior construction services across Ambur and Tirupathur. Quality you can stand on.
