@@ -1,3 +1,4 @@
+
 import Link from "next/link";
 import Image from "next/image";
 
@@ -10,7 +11,7 @@ export function Footer() {
             <Link href="#home" className="flex items-center gap-3 group">
               <div className="relative w-10 h-10 lg:w-12 lg:h-12 overflow-hidden">
                 <Image 
-                  src="/6.png" 
+                  src="/logo%2022.png" 
                   alt="hive haven Logo" 
                   fill
                   className="object-contain"
