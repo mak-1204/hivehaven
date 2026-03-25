@@ -37,16 +37,24 @@ export function Navbar() {
       )}
     >
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <Link href="#home" className="flex items-center group">
+        <Link href="#home" className="flex items-center gap-3 group">
           <Image 
             src="/logo 22.png" 
-            alt="Hive Haven" 
+            alt="Hive Haven Logo" 
             height={52} 
-            width={180}
+            width={52}
             style={{ height: '52px', width: 'auto' }}
             className="object-contain"
             priority
           />
+          <div className="flex flex-col">
+            <span className="font-headline text-2xl font-bold text-white leading-none uppercase tracking-tight">
+              Hive Haven
+            </span>
+            <span className="text-[10px] font-bold text-orange uppercase tracking-[0.2em] mt-0.5">
+              Interiors & Construction
+            </span>
+          </div>
         </Link>
 
         {/* Desktop Navigation */}

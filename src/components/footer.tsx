@@ -7,15 +7,23 @@ export function Footer() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-24 mb-16">
           <div className="space-y-6">
-            <Link href="#home" className="flex items-center group">
+            <Link href="#home" className="flex items-center gap-3 group">
               <Image 
                 src="/logo 22.png" 
-                alt="Hive Haven" 
+                alt="Hive Haven Logo" 
                 height={48} 
-                width={160}
+                width={48}
                 style={{ height: '48px', width: 'auto' }}
                 className="object-contain"
               />
+              <div className="flex flex-col">
+                <span className="font-headline text-2xl font-bold text-white leading-none uppercase tracking-tight">
+                  Hive Haven
+                </span>
+                <span className="text-[10px] font-bold text-orange uppercase tracking-[0.2em] mt-0.5">
+                  Interiors & Construction
+                </span>
+              </div>
             </Link>
             <p className="text-lg leading-relaxed max-w-sm">
               Providing premium tiling and interior construction services across Ambur and Tirupathur. Quality you can stand on.
