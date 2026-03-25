@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 const testimonials = [
   {
     name: "Ravi Kumar",
-    location: "Chennai",
+    location: "Ambur",
     text: "The team transformed our living room tiles in just 3 days. The laser alignment is perfect. Highly recommended for any interior work!",
   },
   {
@@ -14,7 +14,7 @@ const testimonials = [
   },
   {
     name: "Suresh Babu",
-    location: "Chennai",
+    location: "Ambur",
     text: "I hired hive haven for our entire commercial complex tiling. Their speed and quality of work are unmatched in Tirupathur district.",
   },
 ];
