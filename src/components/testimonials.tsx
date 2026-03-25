@@ -15,7 +15,7 @@ const testimonials = [
   {
     name: "Suresh Babu",
     location: "Chennai",
-    text: "I hired hive haven for our entire commercial complex tiling. Their speed and quality of work are unmatched in Tirupathur district.",
+    text: "I hired hive haven for our entire commercial complex tiling. Their speed and quality of work are unmatched",
   },
 ];
 
