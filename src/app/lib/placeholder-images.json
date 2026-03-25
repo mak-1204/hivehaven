@@ -17,25 +17,25 @@
       "id": "project-custom-3",
       "description": "Kitchen Backsplash — Vellore",
       "imageUrl": "/3.jpg",
-      "imageHint": "floor tiling"
-    },
-    {
-      "id": "project-2",
-      "description": "Kitchen Backsplash — Chennai",
-      "imageUrl": "https://picsum.photos/seed/102/800/600",
       "imageHint": "kitchen tiles"
     },
     {
-      "id": "project-3",
+      "id": "project-custom-4",
       "description": "Outdoor Parking — Tirupathur",
-      "imageUrl": "https://picsum.photos/seed/103/800/600",
+      "imageUrl": "/4.jpg",
       "imageHint": "paving tiles"
     },
     {
-      "id": "project-4",
+      "id": "project-2",
       "description": "Commercial Space — Chennai",
-      "imageUrl": "https://picsum.photos/seed/104/800/600",
+      "imageUrl": "https://picsum.photos/seed/102/800/600",
       "imageHint": "commercial flooring"
+    },
+    {
+      "id": "project-3",
+      "description": "Residential Tiling — Chennai",
+      "imageUrl": "https://picsum.photos/seed/103/800/600",
+      "imageHint": "floor tiles"
     }
   ]
 }
