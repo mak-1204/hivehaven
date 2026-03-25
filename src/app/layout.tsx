@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata = {
-  title: "hive haven — High Quality Tile Fitting & Interiors in Ambur, Chennai & Katpadi",
-  description: "Professional tile fitting and interior construction in Ambur, Chennai & Katpadi. Better quality at lower costs.",
+  title: "hive haven — High Quality Tile Fitting & Interiors in Chennai, Tirupathur & Vellore",
+  description: "Professional tile fitting and interior construction across Chennai, Tirupathur District, and Vellore District. Better quality at lower costs.",
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",

@@ -26,7 +26,7 @@ export function Footer() {
               </div>
             </Link>
             <p className="text-base md:text-lg leading-relaxed max-w-sm">
-              Providing premium tiling and interior construction services across Ambur, Chennai and Katpadi. Quality you can stand on.
+              Providing premium tiling and interior construction services across Chennai, Tirupathur and Vellore Districts. Quality you can stand on.
             </p>
           </div>
           
@@ -43,7 +43,7 @@ export function Footer() {
           <div className="flex flex-col items-center md:items-start text-center md:text-left space-y-6 md:col-span-2 lg:col-span-1">
             <h4 className="text-white font-bold text-sm tracking-widest uppercase">Contact Us</h4>
             <div className="space-y-4">
-              <p>Serving Ambur, Chennai & Katpadi, Tamil Nadu</p>
+              <p>Serving All over Chennai, Tirupathur & Vellore Districts</p>
               <p className="text-xl md:text-2xl font-bold text-white">Ram: +91 81229 94071</p>
             </div>
           </div>

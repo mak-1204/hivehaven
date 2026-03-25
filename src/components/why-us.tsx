@@ -24,7 +24,7 @@ const reasons = [
   {
     icon: <Users className="h-6 w-6" />,
     title: "Local Experts",
-    description: "Deeply rooted in Ambur, Chennai & Katpadi with over 5 years of local trust.",
+    description: "Deeply rooted in Chennai, Tirupathur & Vellore with over 5 years of local trust.",
   },
   {
     icon: <CheckCircle2 className="h-6 w-6" />,

@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState, useEffect } from "react";
@@ -38,7 +37,6 @@ const carouselData = [
 export function Hero() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
-  // Preload all images and start carousel interval
   useEffect(() => {
     // Preload
     carouselData.forEach((item) => {
@@ -56,7 +54,7 @@ export function Hero() {
   const stats = [
     { label: "50+ Projects Completed" },
     { label: "5+ Years Experience" },
-    { label: "Ambur, Chennai & Katpadi" },
+    { label: "Chennai, Tirupathur & Vellore" },
     { label: "Free Site Visit" },
   ];
 
@@ -82,10 +80,10 @@ export function Hero() {
               loading={index === 0 ? "eager" : "lazy"}
             />
             
-            {/* Dark Overlay - Inside the transition div so it stays synced with images */}
+            {/* Dark Overlay */}
             <div className="absolute inset-0 bg-[#1E0505]/65 z-10" />
 
-            {/* Caption label - Visible above the dark overlay */}
+            {/* Caption label */}
             <div 
               className="absolute bottom-[40px] left-4 md:left-[48px] z-30 bg-black/45 px-4 py-1.5 rounded-[4px] backdrop-blur-sm pointer-events-none"
             >
@@ -104,7 +102,7 @@ export function Hero() {
       <div className="flex-1 flex flex-col items-center justify-center px-4 md:px-8 lg:px-16 pt-32 pb-20 text-center relative z-20">
         <div className="max-w-4xl mx-auto space-y-6 lg:space-y-8 animate-in fade-in slide-in-from-bottom-8 duration-1000">
           <span className="inline-block text-[10px] lg:text-sm font-bold tracking-[0.2em] text-orange uppercase">
-            Ambur, Chennai & Katpadi
+            All over chennai Tirupathur district , Vellore District
           </span>
           
           <h1 className="text-4xl md:text-5xl lg:text-7xl xl:text-8xl font-headline font-bold leading-[1.1] tracking-tight text-white">

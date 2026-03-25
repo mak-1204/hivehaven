@@ -1,4 +1,3 @@
-
 {
   "placeholderImages": [
     {
@@ -9,7 +8,7 @@
     },
     {
       "id": "project-1",
-      "description": "Residential Floor — Ambur",
+      "description": "Residential Floor — Tirupathur",
       "imageUrl": "https://picsum.photos/seed/101/800/600",
       "imageHint": "modern flooring"
     },
@@ -21,13 +20,13 @@
     },
     {
       "id": "project-3",
-      "description": "Outdoor Parking — Katpadi",
+      "description": "Outdoor Parking — Vellore",
       "imageUrl": "https://picsum.photos/seed/103/800/600",
       "imageHint": "paving tiles"
     },
     {
       "id": "project-4",
-      "description": "Kitchen Backsplash — Ambur",
+      "description": "Kitchen Backsplash — Tirupathur",
       "imageUrl": "https://picsum.photos/seed/104/800/600",
       "imageHint": "kitchen tiles"
     },
@@ -39,7 +38,7 @@
     },
     {
       "id": "project-6",
-      "description": "Commercial Space — Katpadi",
+      "description": "Commercial Space — Vellore",
       "imageUrl": "https://picsum.photos/seed/106/800/600",
       "imageHint": "office interior"
     }
