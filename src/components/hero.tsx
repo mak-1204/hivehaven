@@ -21,6 +21,14 @@ const carouselData = [
     label: "Bathroom Tiling"
   },
   {
+    src: "https://images.unsplash.com/photo-1600566752447-f4c9a8116b3b?w=1600&q=80",
+    label: "Wall Tile Fitting"
+  },
+  {
+    src: "https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=1600&q=80",
+    label: "Wall Tile Fitting"
+  },
+  {
     src: "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?w=1600&q=80",
     label: "Bathroom Tiling"
   },
@@ -38,7 +46,7 @@ export function Hero() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {
-    // Preload
+    // Preload images
     carouselData.forEach((item) => {
       const img = new window.Image();
       img.src = item.src;
@@ -54,14 +62,14 @@ export function Hero() {
   const stats = [
     { label: "50+ Projects Completed" },
     { label: "5+ Years Experience" },
-    { label: "Chennai, Tirupathur & Vellore" },
+    { label: "Chennai, Tirupathur Dis & Vellore Dis" },
     { label: "Free Site Visit" },
   ];
 
   return (
     <section id="home" className="relative min-h-screen flex flex-col bg-maroon text-white overflow-hidden">
       {/* Background Carousel */}
-      <div className="absolute inset-0 z-0 bg-[#1E0505]">
+      <div className="absolute inset-0 z-0 bg-maroon">
         {carouselData.map((item, index) => (
           <div
             key={item.src}
@@ -80,10 +88,10 @@ export function Hero() {
               loading={index === 0 ? "eager" : "lazy"}
             />
             
-            {/* Dark Overlay */}
-            <div className="absolute inset-0 bg-[#1E0505]/65 z-10" />
+            {/* Dark Overlay - z-index 20 ensures it's above images but below content */}
+            <div className="absolute inset-0 bg-[#1E0505]/65 z-20" />
 
-            {/* Caption label */}
+            {/* Caption label - z-index 30 ensures it's above overlay */}
             <div 
               className="absolute bottom-[40px] left-4 md:left-[48px] z-30 bg-black/45 px-4 py-1.5 rounded-[4px] backdrop-blur-sm pointer-events-none"
             >
@@ -96,7 +104,7 @@ export function Hero() {
       </div>
       
       {/* Background Pattern Overlay */}
-      <div className="absolute inset-0 honeycomb-pattern pointer-events-none opacity-5 z-[11]" />
+      <div className="absolute inset-0 honeycomb-pattern pointer-events-none opacity-5 z-[21]" />
       
       {/* Main Content */}
       <div className="flex-1 flex flex-col items-center justify-center px-4 md:px-8 lg:px-16 pt-32 pb-20 text-center relative z-20">
