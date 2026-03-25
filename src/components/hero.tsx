@@ -10,49 +10,48 @@ import { cn } from "@/lib/utils";
 
 const carouselData = [
   {
-    original: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1600&q=80",
-    fallback: "https://picsum.photos/seed/tiles1/1600/900"
+    src: "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=1600&q=80",
+    label: "Floor Tile Fitting"
   },
   {
-    original: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80",
-    fallback: "https://picsum.photos/seed/worker1/1600/900"
+    src: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1600&q=80",
+    label: "Floor Tile Fitting"
   },
   {
-    original: "https://images.unsplash.com/photo-1589939705384-5185138a04be?w=1600&q=80",
-    fallback: "https://picsum.photos/seed/const1/1600/900"
+    src: "https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1600&q=80",
+    label: "Bathroom Tiling"
   },
   {
-    original: "https://images.unsplash.com/photo-1626885930974-4b69aa21bbf9?w=1600&q=80",
-    fallback: "https://picsum.photos/seed/bathroom1/1600/900"
+    src: "https://images.unsplash.com/photo-1600566752447-f4c9a8116b3b?w=1600&q=80",
+    label: "Wall Tile Fitting"
   },
   {
-    original: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1600&q=80",
-    fallback: "https://picsum.photos/seed/interior1/1600/900"
+    src: "https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=1600&q=80",
+    label: "Wall Tile Fitting"
   },
   {
-    original: "https://images.unsplash.com/photo-1590725121839-892b458a74fe?w=1600&q=80",
-    fallback: "https://picsum.photos/seed/arch1/1600/900"
+    src: "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?w=1600&q=80",
+    label: "Bathroom Tiling"
+  },
+  {
+    src: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80",
+    label: "Outdoor & Parking Tiles"
+  },
+  {
+    src: "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=1600&q=80",
+    label: "Outdoor & Parking Tiles"
   }
 ];
 
 export function Hero() {
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [imageSources, setImageSources] = useState(carouselData.map(img => img.original));
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % imageSources.length);
+      setCurrentIndex((prev) => (prev + 1) % carouselData.length);
     }, 4000);
     return () => clearInterval(timer);
-  }, [imageSources.length]);
-
-  const handleImageError = (index: number) => {
-    setImageSources(prev => {
-      const newSources = [...prev];
-      newSources[index] = carouselData[index].fallback;
-      return newSources;
-    });
-  };
+  }, []);
 
   const stats = [
     { label: "50+ Projects Completed" },
@@ -65,23 +64,30 @@ export function Hero() {
     <section id="home" className="relative min-h-screen flex flex-col bg-maroon text-white overflow-hidden">
       {/* Background Carousel */}
       <div className="absolute inset-0 z-0">
-        {imageSources.map((src, index) => (
+        {carouselData.map((item, index) => (
           <div
-            key={`${index}-${src}`}
+            key={`${index}-${item.src}`}
             className={cn(
               "absolute inset-0 transition-opacity duration-1000 ease-in-out",
               index === currentIndex ? "opacity-100" : "opacity-0"
             )}
           >
             <Image
-              src={src}
-              alt={`Professional at work ${index + 1}`}
+              src={item.src}
+              alt={item.label}
               fill
               priority={index === 0}
               className="object-cover"
               sizes="100vw"
-              onError={() => handleImageError(index)}
             />
+            {/* Caption label - Visible above the dark overlay */}
+            <div 
+              className="absolute bottom-[40px] left-4 md:left-[48px] z-30 bg-black/45 px-4 py-1.5 rounded-[4px] backdrop-blur-sm pointer-events-none"
+            >
+              <span className="font-body text-[13px] text-white uppercase tracking-[1.5px] font-medium">
+                {item.label}
+              </span>
+            </div>
           </div>
         ))}
         {/* Dark Overlay (rgba(30, 5, 5, 0.65)) */}
