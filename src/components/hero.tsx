@@ -46,10 +46,18 @@ const carouselData = [
 export function Hero() {
   const [currentIndex, setCurrentIndex] = useState(0);
 
+  // Preload all images and start carousel interval
   useEffect(() => {
+    // Preload
+    carouselData.forEach((item) => {
+      const img = new window.Image();
+      img.src = item.src;
+    });
+
     const timer = setInterval(() => {
       setCurrentIndex((prev) => (prev + 1) % carouselData.length);
     }, 4000);
+    
     return () => clearInterval(timer);
   }, []);
 
@@ -69,7 +77,7 @@ export function Hero() {
             key={`${index}-${item.src}`}
             className={cn(
               "absolute inset-0 transition-opacity duration-1000 ease-in-out",
-              index === currentIndex ? "opacity-100" : "opacity-0"
+              index === currentIndex ? "opacity-100 z-[1]" : "opacity-0 z-0"
             )}
           >
             <Image
@@ -80,6 +88,10 @@ export function Hero() {
               className="object-cover"
               sizes="100vw"
             />
+            
+            {/* Dark Overlay - Inside the transition div so it stays synced with images */}
+            <div className="absolute inset-0 bg-[#1E0505]/65 z-10" />
+
             {/* Caption label - Visible above the dark overlay */}
             <div 
               className="absolute bottom-[40px] left-4 md:left-[48px] z-30 bg-black/45 px-4 py-1.5 rounded-[4px] backdrop-blur-sm pointer-events-none"
@@ -90,8 +102,6 @@ export function Hero() {
             </div>
           </div>
         ))}
-        {/* Dark Overlay (rgba(30, 5, 5, 0.65)) */}
-        <div className="absolute inset-0 bg-[#1E0505]/65 z-10" />
       </div>
       
       {/* Background Pattern Overlay */}
