@@ -26,10 +26,10 @@
       "imageHint": "paving tiles"
     },
     {
-      "id": "project-2",
-      "description": "Commercial Space — Chennai",
-      "imageUrl": "https://picsum.photos/seed/102/800/600",
-      "imageHint": "commercial flooring"
+      "id": "project-custom-5",
+      "description": "Commercial Flooring — Chennai",
+      "imageUrl": "/5.jpg",
+      "imageHint": "commercial tiles"
     },
     {
       "id": "project-3",
