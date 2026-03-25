@@ -71,13 +71,13 @@ export function Hero() {
   return (
     <section id="home" className="relative min-h-screen flex flex-col bg-maroon text-white overflow-hidden">
       {/* Background Carousel */}
-      <div className="absolute inset-0 z-0">
+      <div className="absolute inset-0 z-0 bg-[#1E0505]">
         {carouselData.map((item, index) => (
           <div
-            key={`${index}-${item.src}`}
+            key={item.src}
             className={cn(
               "absolute inset-0 transition-opacity duration-1000 ease-in-out",
-              index === currentIndex ? "opacity-100 z-[1]" : "opacity-0 z-0"
+              index === currentIndex ? "opacity-100 z-10" : "opacity-0 z-0"
             )}
           >
             <Image
@@ -87,6 +87,7 @@ export function Hero() {
               priority={index === 0}
               className="object-cover"
               sizes="100vw"
+              loading={index === 0 ? "eager" : "lazy"}
             />
             
             {/* Dark Overlay - Inside the transition div so it stays synced with images */}
