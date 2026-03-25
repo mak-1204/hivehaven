@@ -1,10 +1,17 @@
+
 {
   "placeholderImages": [
     {
-      "id": "hero-bg",
-      "description": "Premium Luxury Tiling",
-      "imageUrl": "https://picsum.photos/seed/hero-tiles/1920/1080",
-      "imageHint": "luxury flooring"
+      "id": "project-custom-1",
+      "description": "Premium Floor Fitting — Chennai",
+      "imageUrl": "/1.jpg",
+      "imageHint": "floor tiles"
+    },
+    {
+      "id": "project-custom-2",
+      "description": "Modern Exterior Tiling — Tirupathur",
+      "imageUrl": "/2.jpg",
+      "imageHint": "exterior tiles"
     },
     {
       "id": "project-1",
