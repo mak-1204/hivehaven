@@ -11,27 +11,27 @@ import { cn } from "@/lib/utils";
 const carouselData = [
   {
     original: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1600&q=80",
-    fallback: "https://source.unsplash.com/1600x900/?indian,tile,flooring"
-  },
-  {
-    original: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=1600&q=80",
-    fallback: "https://source.unsplash.com/1600x900/?india,construction,worker"
+    fallback: "https://picsum.photos/seed/tiles1/1600/900"
   },
   {
     original: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80",
-    fallback: "https://source.unsplash.com/1600x900/?indian,interior,home"
+    fallback: "https://picsum.photos/seed/worker1/1600/900"
+  },
+  {
+    original: "https://images.unsplash.com/photo-1589939705384-5185138a04be?w=1600&q=80",
+    fallback: "https://picsum.photos/seed/const1/1600/900"
   },
   {
     original: "https://images.unsplash.com/photo-1626885930974-4b69aa21bbf9?w=1600&q=80",
-    fallback: "https://source.unsplash.com/1600x900/?india,bathroom,tiles"
+    fallback: "https://picsum.photos/seed/bathroom1/1600/900"
   },
   {
     original: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1600&q=80",
-    fallback: "https://source.unsplash.com/1600x900/?indian,house,renovation"
+    fallback: "https://picsum.photos/seed/interior1/1600/900"
   },
   {
     original: "https://images.unsplash.com/photo-1590725121839-892b458a74fe?w=1600&q=80",
-    fallback: "https://source.unsplash.com/1600x900/?india,architecture"
+    fallback: "https://picsum.photos/seed/arch1/1600/900"
   }
 ];
 

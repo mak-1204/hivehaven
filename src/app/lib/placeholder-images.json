@@ -9,37 +9,37 @@
     },
     {
       "id": "project-1",
-      "description": "Residential Floor Ambur",
+      "description": "Residential Floor — Ambur",
       "imageUrl": "https://picsum.photos/seed/101/800/600",
       "imageHint": "modern flooring"
     },
     {
       "id": "project-2",
-      "description": "Bathroom Renovation Tirupathur",
+      "description": "Bathroom Renovation — Chennai",
       "imageUrl": "https://picsum.photos/seed/102/800/600",
       "imageHint": "modern bathroom"
     },
     {
       "id": "project-3",
-      "description": "Outdoor Parking Ambur",
+      "description": "Outdoor Parking — Katpadi",
       "imageUrl": "https://picsum.photos/seed/103/800/600",
       "imageHint": "paving tiles"
     },
     {
       "id": "project-4",
-      "description": "Kitchen Backsplash Tirupathur",
+      "description": "Kitchen Backsplash — Ambur",
       "imageUrl": "https://picsum.photos/seed/104/800/600",
       "imageHint": "kitchen tiles"
     },
     {
       "id": "project-5",
-      "description": "Living Room Transformation Ambur",
+      "description": "Living Room Transformation — Chennai",
       "imageUrl": "https://picsum.photos/seed/105/800/600",
       "imageHint": "interior design"
     },
     {
       "id": "project-6",
-      "description": "Commercial Space Tirupathur",
+      "description": "Commercial Space — Katpadi",
       "imageUrl": "https://picsum.photos/seed/106/800/600",
       "imageHint": "office interior"
     }
