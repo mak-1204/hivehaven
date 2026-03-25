@@ -21,7 +21,7 @@ export function Footer() {
                   hive haven
                 </span>
                 <span className="text-[10px] font-bold text-orange uppercase tracking-[0.2em] mt-0.5">
-                  Interiors & Construction
+                  interior and exterior tiling
                 </span>
               </div>
             </Link>
