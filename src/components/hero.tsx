@@ -9,11 +9,11 @@ import { Phone } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const carouselImages = [
-  "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600",
-  "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=1600",
-  "https://images.unsplash.com/photo-1484154218962-a197022b5858?w=1600",
-  "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600",
-  "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600",
+  "https://images.unsplash.com/photo-1594498257602-32638e982f12?w=1600", // Indian construction site context
+  "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=1600", // Modern luxury tiling
+  "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=1600", // Professional construction/engineering
+  "https://images.unsplash.com/photo-1590644365607-1c5a519a7a37?w=1600", // Modern Indian home interior
+  "https://images.unsplash.com/photo-1541888946425-d81bb19480c5?w=1600", // Modern architecture and structural work
 ];
 
 export function Hero() {
