@@ -6,7 +6,7 @@ const services = [
   {
     title: "Floor Tile Fitting",
     description: "Flawless installation for living rooms, bedrooms, and halls with laser-level precision.",
-    image: "https://picsum.photos/seed/floor-tiles/800/600"
+    image: "/Floor Tile Fitting.jpeg"
   },
   {
     title: "Wall Tile Fitting",
