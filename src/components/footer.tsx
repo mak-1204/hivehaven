@@ -10,7 +10,7 @@ export function Footer() {
             <Link href="#home" className="flex items-center gap-3 group">
               <div className="relative w-10 h-10 lg:w-12 lg:h-12 overflow-hidden">
                 <Image 
-                  src="/logo 22.png" 
+                  src="/6.png" 
                   alt="hive haven Logo" 
                   fill
                   className="object-contain"

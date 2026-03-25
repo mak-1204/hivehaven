@@ -40,7 +40,7 @@ export function Navbar() {
         <Link href="#home" className="flex items-center gap-3 group">
           <div className="relative h-10 w-auto lg:h-[52px]">
             <Image 
-              src="/logo 22.png" 
+              src="/6.png" 
               alt="hive haven Logo" 
               height={52} 
               width={52}
