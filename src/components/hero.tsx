@@ -47,7 +47,7 @@ export function Hero() {
             >
               <Link href="tel:+918122994071">
                 <Phone className="mr-2 h-5 w-5" />
-                Call: +91 81229 94071
+                Call Ram: +91 81229 94071
               </Link>
             </Button>
           </div>
