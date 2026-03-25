@@ -1,4 +1,3 @@
-
 import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
 
@@ -23,13 +22,13 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="py-24 lg:py-32 bg-offwhite">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="space-y-4 mb-16">
-          <span className="text-orange font-bold text-sm tracking-widest uppercase">
+    <section id="services" className="py-20 lg:py-32 bg-offwhite">
+      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
+        <div className="space-y-4 mb-12 lg:mb-16 text-center md:text-left">
+          <span className="text-orange font-bold text-xs md:text-sm tracking-widest uppercase">
             What We Do
           </span>
-          <h2 className="text-4xl lg:text-6xl font-headline font-bold text-maroon">
+          <h2 className="text-3xl md:text-4xl lg:text-6xl font-headline font-bold text-maroon">
             Tile Fitting, Done Right
           </h2>
         </div>
@@ -39,15 +38,15 @@ export function Services() {
             <div
               key={service.title}
               className={cn(
-                "group relative bg-white p-8 lg:p-10 border-t-4 border-orange shadow-sm transition-all duration-300",
+                "group relative bg-white p-8 border-t-4 border-orange shadow-sm transition-all duration-300",
                 "hover:bg-maroon hover:shadow-2xl"
               )}
             >
               <div className="space-y-4">
-                <h3 className="text-2xl font-headline font-bold text-maroon group-hover:text-white transition-colors">
+                <h3 className="text-xl md:text-2xl font-headline font-bold text-maroon group-hover:text-white transition-colors">
                   {service.title}
                 </h3>
-                <p className="text-muted-foreground group-hover:text-white/70 transition-colors leading-relaxed">
+                <p className="text-sm md:text-base text-muted-foreground group-hover:text-white/70 transition-colors leading-relaxed">
                   {service.description}
                 </p>
               </div>

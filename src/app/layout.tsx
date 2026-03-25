@@ -2,9 +2,13 @@ import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
-export const metadata: Metadata = {
-  title: 'hive haven — High Quality Tile Fitting & Interiors at Low Costs',
-  description: 'Professional tile fitting and interior construction in Ambur, Chennai & Katpadi. We deliver premium quality at unbeatable low costs.',
+export const metadata = {
+  title: "hive haven — High Quality Tile Fitting & Interiors in Ambur, Chennai & Katpadi",
+  description: "Professional tile fitting and interior construction in Ambur, Chennai & Katpadi. Better quality at lower costs.",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({
@@ -19,7 +23,7 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
       </head>
-      <body className="font-body antialiased bg-background text-foreground">
+      <body className="font-body antialiased bg-background text-foreground overflow-x-hidden">
         {children}
         <Toaster />
       </body>
