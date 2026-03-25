@@ -9,11 +9,11 @@ import { Phone } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const carouselImages = [
-  "https://images.unsplash.com/photo-1594498257602-32638e982f12?w=1600", // Indian construction site context
-  "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=1600", // Modern luxury tiling
-  "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=1600", // Professional construction/engineering
-  "https://images.unsplash.com/photo-1590644365607-1c5a519a7a37?w=1600", // Modern Indian home interior
-  "https://images.unsplash.com/photo-1541888946425-d81bb19480c5?w=1600", // Modern architecture and structural work
+  "https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1600&auto=format&fit=crop", // Construction worker in action
+  "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=1600&auto=format&fit=crop", // Professional masonry/tiling context
+  "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop", // Structural construction work
+  "https://images.unsplash.com/photo-1541888946425-d81bb19480c5?q=80&w=1600&auto=format&fit=crop", // Precision engineering/building
+  "https://images.unsplash.com/photo-1621905251918-48416bd8575a?q=80&w=1600&auto=format&fit=crop", // Professional site supervision
 ];
 
 export function Hero() {
@@ -47,7 +47,7 @@ export function Hero() {
           >
             <Image
               src={src}
-              alt={`Slide ${index + 1}`}
+              alt={`Professional at work ${index + 1}`}
               fill
               priority={index === 0}
               className="object-cover"
