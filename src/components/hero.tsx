@@ -1,8 +1,13 @@
+
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
+import Image from "next/image";
 import { Phone } from "lucide-react";
+import { PlaceHolderImages } from "@/lib/placeholder-images";
 
 export function Hero() {
+  const heroImage = PlaceHolderImages.find(img => img.id === "hero-bg");
+
   const stats = [
     { label: "50+ Projects Completed" },
     { label: "5+ Years Experience" },
@@ -12,8 +17,24 @@ export function Hero() {
 
   return (
     <section id="home" className="relative min-h-screen flex flex-col bg-maroon text-white overflow-hidden">
-      {/* Background Pattern */}
-      <div className="absolute inset-0 honeycomb-pattern pointer-events-none opacity-20" />
+      {/* Background Image */}
+      {heroImage && (
+        <div className="absolute inset-0 z-0">
+          <Image
+            src={heroImage.imageUrl}
+            alt={heroImage.description}
+            fill
+            priority
+            className="object-cover"
+            data-ai-hint={heroImage.imageHint}
+          />
+          {/* Dark Gradient Overlay for Readability */}
+          <div className="absolute inset-0 bg-gradient-to-b from-maroon/90 via-maroon/70 to-maroon/90" />
+        </div>
+      )}
+      
+      {/* Background Pattern Overlay */}
+      <div className="absolute inset-0 honeycomb-pattern pointer-events-none opacity-10 z-[1]" />
       
       {/* Main Content */}
       <div className="flex-1 flex flex-col items-center justify-center px-4 md:px-8 lg:px-16 pt-32 pb-20 text-center relative z-10">
@@ -22,12 +43,12 @@ export function Hero() {
             Ambur, Chennai & Katpadi, Tamil Nadu
           </span>
           
-          <h1 className="text-4xl md:text-5xl lg:text-7xl xl:text-8xl font-headline font-bold leading-[1.1] tracking-tight text-offwhite">
+          <h1 className="text-4xl md:text-5xl lg:text-7xl xl:text-8xl font-headline font-bold leading-[1.1] tracking-tight text-white">
             Better Quality. <br className="hidden lg:block" />
             <span className="text-orange">Lower Costs.</span>
           </h1>
           
-          <p className="text-base md:text-lg lg:text-2xl text-offwhite/70 max-w-2xl mx-auto font-body leading-relaxed">
+          <p className="text-base md:text-lg lg:text-2xl text-white/80 max-w-2xl mx-auto font-body leading-relaxed">
             Expert tile fitting & interior construction — delivered with premium precision at prices you can afford. We build spaces worth living in.
           </p>
           
@@ -55,7 +76,7 @@ export function Hero() {
       </div>
 
       {/* Stats Strip */}
-      <div className="bg-maroon-lighter/50 border-t border-white/5 py-8 lg:py-12 relative z-10">
+      <div className="bg-maroon/80 backdrop-blur-sm border-t border-white/5 py-8 lg:py-12 relative z-10">
         <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
             {stats.map((stat, index) => (

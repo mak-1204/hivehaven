@@ -2,6 +2,12 @@
 {
   "placeholderImages": [
     {
+      "id": "hero-bg",
+      "description": "Premium Luxury Tiling",
+      "imageUrl": "https://picsum.photos/seed/hero-tiles/1920/1080",
+      "imageHint": "luxury flooring"
+    },
+    {
       "id": "project-1",
       "description": "Residential Floor Ambur",
       "imageUrl": "https://picsum.photos/seed/101/800/600",
