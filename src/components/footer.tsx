@@ -11,13 +11,13 @@ export function Footer() {
               <div className="relative w-10 h-10 overflow-hidden">
                 <Image 
                   src="/logo 22.png" 
-                  alt="Hive Haven Logo" 
+                  alt="hive haven Logo" 
                   fill
                   className="object-contain"
                 />
               </div>
               <div className="flex flex-col">
-                <span className="font-headline text-3xl font-bold text-white leading-none tracking-tight">
+                <span className="font-headline text-3xl font-bold text-white leading-none tracking-tight lowercase">
                   hive haven
                 </span>
                 <span className="text-[10px] font-bold text-orange uppercase tracking-[0.2em] mt-0.5">
@@ -26,7 +26,7 @@ export function Footer() {
               </div>
             </Link>
             <p className="text-lg leading-relaxed max-w-sm">
-              Providing premium tiling and interior construction services across Ambur and Tirupathur. Quality you can stand on.
+              Providing premium tiling and interior construction services across Ambur, Chennai and Katpadi. Quality you can stand on.
             </p>
           </div>
           
@@ -43,7 +43,7 @@ export function Footer() {
           <div className="space-y-6">
             <h4 className="text-white font-bold text-sm tracking-widest uppercase">Contact Us</h4>
             <div className="space-y-4">
-              <p>Serving Ambur & Tirupathur, Tamil Nadu</p>
+              <p>Serving Ambur, Chennai & Katpadi, Tamil Nadu</p>
               <p className="text-xl font-bold text-white">+91 81229 94071</p>
               <p>Email: contact@hivehaven.com</p>
             </div>
@@ -51,7 +51,7 @@ export function Footer() {
         </div>
         
         <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 text-sm uppercase tracking-widest">
-          <p>© 2025 Hive Haven Interiors & Constructions. All rights reserved.</p>
+          <p>© 2025 hive haven Interiors & Constructions. All rights reserved.</p>
           <div className="flex gap-8">
             <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>

@@ -1,4 +1,3 @@
-
 import { CheckCircle2, ShieldCheck, Clock, Award, Users, Search } from "lucide-react";
 
 const reasons = [
@@ -25,7 +24,7 @@ const reasons = [
   {
     icon: <Users className="h-6 w-6" />,
     title: "Local Experts",
-    description: "Deeply rooted in Ambur & Tirupathur for over a decade.",
+    description: "Deeply rooted in Ambur, Chennai & Katpadi for over a decade.",
   },
   {
     icon: <CheckCircle2 className="h-6 w-6" />,
@@ -40,7 +39,7 @@ export function WhyUs() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col items-center text-center space-y-4 mb-16">
           <span className="text-orange font-bold text-sm tracking-widest uppercase">
-            Why Hive Haven
+            Why hive haven
           </span>
           <h2 className="text-4xl lg:text-6xl font-headline font-bold text-maroon max-w-2xl">
             Built on Trust, Finished with Pride

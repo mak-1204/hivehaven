@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Phone } from "lucide-react";
@@ -7,7 +6,7 @@ export function Hero() {
   const stats = [
     { label: "500+ Projects Completed" },
     { label: "10+ Years Experience" },
-    { label: "Ambur & Tirupathur" },
+    { label: "Ambur, Chennai & Katpadi" },
     { label: "Free Site Visit" },
   ];
 
@@ -20,7 +19,7 @@ export function Hero() {
       <div className="flex-1 flex flex-col items-center justify-center px-6 pt-20 text-center relative z-10">
         <div className="max-w-4xl mx-auto space-y-8 animate-in fade-in slide-in-from-bottom-8 duration-1000">
           <span className="inline-block text-xs lg:text-sm font-bold tracking-[0.2em] text-orange uppercase">
-            Ambur & Tirupathur, Tamil Nadu
+            Ambur, Chennai & Katpadi, Tamil Nadu
           </span>
           
           <h1 className="text-5xl lg:text-8xl font-headline font-bold leading-[1.1] tracking-tight text-offwhite">
