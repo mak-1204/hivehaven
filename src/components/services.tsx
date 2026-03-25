@@ -16,7 +16,7 @@ const services = [
   {
     title: "Bathroom Tiling",
     description: "Waterproof, non-slip solutions for modern bathrooms and utility areas.",
-    image: "https://picsum.photos/seed/bathroom-tiles/800/600"
+    image: "/bathroom-tiles-fitting-service.jpeg"
   },
   {
     title: "Outdoor & Parking Tiles",
