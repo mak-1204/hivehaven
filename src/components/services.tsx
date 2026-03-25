@@ -11,7 +11,7 @@ const services = [
   {
     title: "Wall Tile Fitting",
     description: "Decorative and functional wall cladding that elevates the aesthetics of any room.",
-    image: "https://picsum.photos/seed/wall-tiles/800/600"
+    image: "/Wall Tile Fitting.jpeg"
   },
   {
     title: "Bathroom Tiling",
