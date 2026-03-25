@@ -5,37 +5,37 @@
       "id": "project-custom-1",
       "description": "Premium Wall Fitting — Chennai",
       "imageUrl": "/1.jpg",
-      "imageHint": "floor tiles"
+      "imageHint": "wall tiles"
     },
     {
       "id": "project-custom-2",
       "description": "Bathroom Tile Renovation — Tirupathur",
       "imageUrl": "/2.jpg",
-      "imageHint": "exterior tiles"
+      "imageHint": "bathroom tiles"
     },
     {
-      "id": "project-1",
-      "description": "Residential Floor — Tirupathur",
-      "imageUrl": "https://picsum.photos/seed/101/800/600",
-      "imageHint": "modern flooring"
+      "id": "project-custom-3",
+      "description": "Living Room Transformation — Vellore",
+      "imageUrl": "/3.jpg",
+      "imageHint": "floor tiling"
     },
     {
       "id": "project-2",
-      "description": "Bathroom Renovation — Chennai",
+      "description": "Kitchen Backsplash — Chennai",
       "imageUrl": "https://picsum.photos/seed/102/800/600",
-      "imageHint": "modern bathroom"
+      "imageHint": "kitchen tiles"
     },
     {
       "id": "project-3",
-      "description": "Outdoor Parking — Vellore",
+      "description": "Outdoor Parking — Tirupathur",
       "imageUrl": "https://picsum.photos/seed/103/800/600",
       "imageHint": "paving tiles"
     },
     {
       "id": "project-4",
-      "description": "Kitchen Backsplash — Tirupathur",
+      "description": "Commercial Space — Chennai",
       "imageUrl": "https://picsum.photos/seed/104/800/600",
-      "imageHint": "kitchen tiles"
+      "imageHint": "commercial flooring"
     }
   ]
 }
