@@ -32,9 +32,9 @@
       "imageHint": "commercial tiles"
     },
     {
-      "id": "project-3",
-      "description": "Residential Tiling — Chennai",
-      "imageUrl": "https://picsum.photos/seed/103/800/600",
+      "id": "project-custom-6",
+      "description": "Residential Tiling — Vellore",
+      "imageUrl": "/6.jpg",
       "imageHint": "floor tiles"
     }
   ]
