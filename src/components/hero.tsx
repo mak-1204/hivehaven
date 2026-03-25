@@ -22,14 +22,6 @@ const carouselData = [
     label: "Bathroom Tiling"
   },
   {
-    src: "https://images.unsplash.com/photo-1600566752447-f4c9a8116b3b?w=1600&q=80",
-    label: "Wall Tile Fitting"
-  },
-  {
-    src: "https://images.unsplash.com/photo-1615971677499-5467cbab01c0?w=1600&q=80",
-    label: "Wall Tile Fitting"
-  },
-  {
     src: "https://images.unsplash.com/photo-1631889993959-41b4e9c6e3c5?w=1600&q=80",
     label: "Bathroom Tiling"
   },
