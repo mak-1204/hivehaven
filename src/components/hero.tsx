@@ -43,7 +43,7 @@ export function Hero() {
               asChild
               variant="outline"
               size="lg"
-              className="border-white/30 text-white hover:bg-white/10 rounded-full px-10 h-14 text-lg"
+              className="bg-transparent border-white/30 text-white hover:bg-white/10 rounded-full px-10 h-14 text-lg"
             >
               <Link href="tel:+918122994071">
                 <Phone className="mr-2 h-5 w-5" />
