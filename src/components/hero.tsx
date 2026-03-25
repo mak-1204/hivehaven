@@ -8,23 +8,51 @@ import Image from "next/image";
 import { Phone } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-const carouselImages = [
-  "https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1600&auto=format&fit=crop", // Construction worker in action
-  "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?q=80&w=1600&auto=format&fit=crop", // Professional masonry/tiling context
-  "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop", // Structural construction work
-  "https://images.unsplash.com/photo-1541888946425-d81bb19480c5?q=80&w=1600&auto=format&fit=crop", // Precision engineering/building
-  "https://images.unsplash.com/photo-1621905251918-48416bd8575a?q=80&w=1600&auto=format&fit=crop", // Professional site supervision
+const carouselData = [
+  {
+    original: "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=1600&q=80",
+    fallback: "https://source.unsplash.com/1600x900/?indian,tile,flooring"
+  },
+  {
+    original: "https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?w=1600&q=80",
+    fallback: "https://source.unsplash.com/1600x900/?india,construction,worker"
+  },
+  {
+    original: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1600&q=80",
+    fallback: "https://source.unsplash.com/1600x900/?indian,interior,home"
+  },
+  {
+    original: "https://images.unsplash.com/photo-1626885930974-4b69aa21bbf9?w=1600&q=80",
+    fallback: "https://source.unsplash.com/1600x900/?india,bathroom,tiles"
+  },
+  {
+    original: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?w=1600&q=80",
+    fallback: "https://source.unsplash.com/1600x900/?indian,house,renovation"
+  },
+  {
+    original: "https://images.unsplash.com/photo-1590725121839-892b458a74fe?w=1600&q=80",
+    fallback: "https://source.unsplash.com/1600x900/?india,architecture"
+  }
 ];
 
 export function Hero() {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [imageSources, setImageSources] = useState(carouselData.map(img => img.original));
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setCurrentIndex((prev) => (prev + 1) % carouselImages.length);
+      setCurrentIndex((prev) => (prev + 1) % imageSources.length);
     }, 4000);
     return () => clearInterval(timer);
-  }, []);
+  }, [imageSources.length]);
+
+  const handleImageError = (index: number) => {
+    setImageSources(prev => {
+      const newSources = [...prev];
+      newSources[index] = carouselData[index].fallback;
+      return newSources;
+    });
+  };
 
   const stats = [
     { label: "50+ Projects Completed" },
@@ -37,9 +65,9 @@ export function Hero() {
     <section id="home" className="relative min-h-screen flex flex-col bg-maroon text-white overflow-hidden">
       {/* Background Carousel */}
       <div className="absolute inset-0 z-0">
-        {carouselImages.map((src, index) => (
+        {imageSources.map((src, index) => (
           <div
-            key={src}
+            key={`${index}-${src}`}
             className={cn(
               "absolute inset-0 transition-opacity duration-1000 ease-in-out",
               index === currentIndex ? "opacity-100" : "opacity-0"
@@ -52,6 +80,7 @@ export function Hero() {
               priority={index === 0}
               className="object-cover"
               sizes="100vw"
+              onError={() => handleImageError(index)}
             />
           </div>
         ))}
