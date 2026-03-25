@@ -18,24 +18,6 @@
       "description": "Kitchen Backsplash — Vellore",
       "imageUrl": "/3.jpg",
       "imageHint": "kitchen tiles"
-    },
-    {
-      "id": "project-custom-4",
-      "description": "Living Space Tile — Tirupathur",
-      "imageUrl": "/4.jpg",
-      "imageHint": "paving tiles"
-    },
-    {
-      "id": "project-custom-5",
-      "description": "Outdoor Parking — Chennai",
-      "imageUrl": "/5.jpg",
-      "imageHint": "commercial tiles"
-    },
-    {
-      "id": "project-custom-6",
-      "description": "Residential Tiling — Vellore",
-      "imageUrl": "/6.jpg",
-      "imageHint": "floor tiles"
     }
   ]
 }
