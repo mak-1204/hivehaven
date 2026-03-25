@@ -1,9 +1,10 @@
 import { Star } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 const testimonials = [
   {
     name: "Ravi Kumar",
-    location: "Ambur",
+    location: "Chennai",
     text: "The team transformed our living room tiles in just 3 days. The laser alignment is perfect. Highly recommended for any interior work!",
   },
   {
@@ -13,7 +14,7 @@ const testimonials = [
   },
   {
     name: "Suresh Babu",
-    location: "Ambur",
+    location: "Chennai",
     text: "I hired hive haven for our entire commercial complex tiling. Their speed and quality of work are unmatched in Tirupathur district.",
   },
 ];
@@ -48,7 +49,7 @@ export function Testimonials() {
               <div className="border-t border-maroon/10 pt-4 md:pt-6">
                 <p className="font-bold text-maroon">{t.name}</p>
                 <p className="text-[10px] md:text-xs text-muted-foreground uppercase tracking-widest font-medium">
-                  {t.location}, Tamil Nadu
+                  {t.location}, TAMIL NADU
                 </p>
               </div>
             </div>
@@ -58,5 +59,3 @@ export function Testimonials() {
     </section>
   );
 }
-
-import { cn } from "@/lib/utils";
