@@ -17,7 +17,7 @@ export function Footer() {
                 className="object-contain"
               />
               <div className="flex flex-col">
-                <span className="font-body text-2xl font-bold text-white leading-none uppercase tracking-tight">
+                <span className="font-headline text-2xl font-bold text-white leading-none uppercase tracking-tight">
                   Hive Haven
                 </span>
                 <span className="text-[10px] font-bold text-orange uppercase tracking-[0.2em] mt-0.5">
