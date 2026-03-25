@@ -45,7 +45,6 @@ export function Footer() {
             <div className="space-y-4">
               <p>Serving Ambur, Chennai & Katpadi, Tamil Nadu</p>
               <p className="text-xl font-bold text-white">Ram: +91 81229 94071</p>
-              <p>Email: contact@hivehaven.com</p>
             </div>
           </div>
         </div>
