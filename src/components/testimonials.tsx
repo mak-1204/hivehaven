@@ -1,55 +1,65 @@
+"use client";
+
 import { Star } from "lucide-react";
-import { cn } from "@/lib/utils";
 
 const testimonials = [
   {
-    name: "Ravi Kumar",
-    location: "Chennai",
-    text: "The team transformed our living room tiles in just 3 days. The laser alignment is perfect. Highly recommended for any interior work!",
+    name: "Mohammed Imran",
+    location: "MC Road, Ambur",
+    project: "G+1 Duplex (2,400 sq. ft.)",
+    quote:
+      "SR Builders handled everything from Vastu floor planning to final handover without a single hidden charge. Seeing weekly progress on WhatsApp gave my family complete peace of mind.",
   },
   {
-    name: "Meena Selvam",
-    location: "Tirupathur",
-    text: "Excellent service! They even helped us choose the right tile designs that match our furniture. Very professional and polite crew.",
+    name: "Karthik & Priya",
+    location: "Bypass Road, Ambur",
+    project: "Contemporary Villa (3,100 sq. ft.)",
+    quote:
+      "We chose the Diamond package and the finishing quality—especially the woodwork, waterproofing, and tiling—exceeded our expectations. Delivered right on the promised date.",
   },
   {
-    name: "Suresh Babu",
-    location: "Chennai",
-    text: "I hired hive haven for our entire commercial complex tiling. Their speed and quality of work are unmatched",
+    name: "S. Rajendran",
+    location: "Oomerabad Road, Ambur",
+    project: "Independent Home (1,650 sq. ft.)",
+    quote:
+      "Direct communication with the Founder made all the difference. Any clarification was solved the same day, and the site engineer checked every concrete pour personally.",
   },
 ];
 
 export function Testimonials() {
   return (
-    <section className="py-20 lg:py-32 bg-maroon text-white">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
-        <div className="text-center space-y-4 mb-12 lg:mb-16">
-          <h2 className="text-3xl md:text-4xl lg:text-6xl font-headline font-bold text-offwhite">
-            What Our Clients Say
+    <section className="py-20 lg:py-24 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="text-center max-w-2xl mx-auto">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-brand">
+            Client Stories
+          </span>
+          <h2 className="mt-2 text-3xl sm:text-4xl font-extrabold text-navy">
+            Trusted by Families Across Ambur, Vellore &amp; Tirupathur
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-          {testimonials.map((t, idx) => (
-            <div 
-              key={idx} 
-              className={cn(
-                "bg-white p-8 md:p-10 lg:p-12 relative shadow-2xl rounded-sm",
-                idx === 2 && "md:col-span-2 lg:col-span-1 md:max-w-md md:mx-auto lg:max-w-none"
-              )}
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+          {testimonials.map((item) => (
+            <div
+              key={item.name}
+              className="rounded-2xl border border-slate-200 bg-slatebg p-7 flex flex-col justify-between"
             >
-              <div className="flex gap-1 mb-4 md:mb-6">
-                {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 md:h-5 md:w-5 fill-orange text-orange" />
-                ))}
+              <div>
+                <div className="flex items-center gap-1 text-brand">
+                  {[...Array(5)].map((_, idx) => (
+                    <Star key={idx} className="h-4 w-4 fill-brand" />
+                  ))}
+                </div>
+                <p className="mt-4 text-sm text-slate-700 leading-relaxed">
+                  &ldquo;{item.quote}&rdquo;
+                </p>
               </div>
-              <blockquote className="text-maroon text-base md:text-lg italic leading-relaxed mb-6 md:mb-8">
-                "{t.text}"
-              </blockquote>
-              <div className="border-t border-maroon/10 pt-4 md:pt-6">
-                <p className="font-bold text-maroon">{t.name}</p>
-                <p className="text-[10px] md:text-xs text-muted-foreground uppercase tracking-widest font-medium">
-                  {t.location}, TAMIL NADU
+
+              <div className="mt-6 pt-4 border-t border-slate-200/80">
+                <p className="text-sm font-bold text-navy">{item.name}</p>
+                <p className="text-xs text-slate-500 mt-0.5">
+                  {item.location} • {item.project}
                 </p>
               </div>
             </div>

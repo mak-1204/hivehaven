@@ -1,39 +1,29 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
   :root {
-    --background: 34 100% 97%; /* Off-white #FFF8F0 */
-    --foreground: 0 63% 10%;    /* Dark Maroon #2C0A0A */
+    --background: 0 0% 100%;
+    --foreground: 217 57% 17%; /* #122543 Deep Navy */
     --card: 0 0% 100%;
-    --card-foreground: 0 63% 10%;
+    --card-foreground: 217 57% 17%;
     --popover: 0 0% 100%;
-    --popover-foreground: 0 63% 10%;
-    --primary: 27 91% 53%;     /* Primary Orange #F47C1A */
-    --primary-foreground: 34 100% 97%;
-    --secondary: 38 81% 52%;   /* Deep Amber #E8A020 */
-    --secondary-foreground: 0 63% 10%;
-    --muted: 34 10% 90%;
-    --muted-foreground: 0 63% 20%;
-    --accent: 167 40% 30%;     /* Accent Teal #2E6B5E */
-    --accent-foreground: 34 100% 97%;
+    --popover-foreground: 217 57% 17%;
+    --primary: 32 85% 50%; /* #EA8714 Amber Orange */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 217 57% 17%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 32 85% 50%;
+    --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 63% 10% / 0.1;
-    --input: 0 63% 10% / 0.1;
-    --ring: 27 91% 53%;
-    --radius: 0.5rem;
-  }
-  .dark {
-    --background: 0 63% 10%;
-    --foreground: 34 100% 97%;
-    --card: 0 63% 15%;
-    --card-foreground: 34 100% 97%;
-    --primary: 27 91% 53%;
-    --primary-foreground: 0 63% 10%;
-    --border: 34 100% 97% / 0.1;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 32 85% 50%;
+    --radius: 0.75rem;
   }
 }
 
@@ -46,11 +36,13 @@
     scroll-behavior: smooth;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-headline;
+    @apply font-headline tracking-tight;
   }
 }
 
-.honeycomb-pattern {
-  background-color: transparent;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='49' viewBox='0 0 28 49'%3E%3Cpath fill='%23F47C1A' fill-opacity='0.05' d='M13.99 9.25l13 7.5v15l-13 7.5L1 31.75v-15l12.99-7.5zM3 17.91v12.68l10.99 6.34 11-6.34V17.91l-11-6.34L3 17.91zM0 15l12.98-7.5V0h2v7.5L28 15v1h-2v12.1l-11-6.34L15 21.1l11 6.34V41l-12.02 6.93V49h-2v-1.07L0 41v-1h2V27.44l11 6.34 1.02-1.74-11-6.34V16H0v-1z'%3E%3C/path%3E%3C/svg%3E");
+.architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(18, 37, 67, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 37, 67, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
 }

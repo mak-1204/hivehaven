@@ -1,61 +1,130 @@
-
-import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
+import { MapPin, MessageCircle, Phone } from "lucide-react";
+import { DISPLAY_PHONE, getWhatsAppUrl } from "@/lib/contact";
 
 export function Footer() {
   return (
-    <footer className="bg-maroon text-white/70 py-12 md:py-16">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 lg:gap-24 mb-12 md:mb-16">
-          <div className="flex flex-col items-center md:items-start text-center md:text-left space-y-6">
-            <Link href="#home" className="flex items-center gap-3 group">
-              <div className="relative w-10 h-10 lg:w-12 lg:h-12 overflow-hidden">
-                <Image 
-                  src="/logo%2022.png" 
-                  alt="hive haven Logo" 
+    <footer className="bg-navy-dark text-slate-300 border-t border-white/10">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+          {/* Brand Column */}
+          <div className="space-y-4">
+            <div className="flex items-center gap-3">
+              <div className="relative h-14 w-16 rounded-lg overflow-hidden bg-navy border border-white/10">
+                <Image
+                  src="/SR%20Builders%20logo%20dark%20background.png"
+                  alt="SR Builders Ambur"
                   fill
-                  className="object-contain"
+                  className="object-contain p-1"
                 />
               </div>
-              <div className="flex flex-col items-start">
-                <span className="font-headline text-2xl lg:text-3xl font-bold text-white leading-none tracking-tight lowercase">
-                  hive haven
-                </span>
-                <span className="text-[10px] font-bold text-orange uppercase tracking-[0.2em] mt-0.5">
-                  interior and exterior tiling
-                </span>
+              <div>
+                <p className="text-lg font-extrabold text-white leading-none">
+                  SR BUILDERS
+                </p>
+                <p className="text-[11px] font-semibold text-brand uppercase tracking-[0.2em] mt-1">
+                  Ambur
+                </p>
               </div>
-            </Link>
-            <p className="text-base md:text-lg leading-relaxed max-w-sm">
-              Providing premium tiling and interior construction services across Chennai, Tirupathur and Vellore Districts. Quality you can stand on.
+            </div>
+            <p className="text-sm text-slate-400 leading-relaxed">
+              End-to-end turnkey home construction, architectural design, and
+              transparent Cost-Plus building partner in Ambur, Tamil Nadu.
             </p>
           </div>
-          
-          <div className="flex flex-col items-center md:items-start space-y-6">
-            <h4 className="text-white font-bold text-sm tracking-widest uppercase">Quick Links</h4>
-            <div className="flex flex-col items-center md:items-start gap-4">
-              <Link href="#home" className="hover:text-orange transition-colors min-h-[44px] flex items-center">Home</Link>
-              <Link href="#services" className="hover:text-orange transition-colors min-h-[44px] flex items-center">Services</Link>
-              <Link href="#work" className="hover:text-orange transition-colors min-h-[44px] flex items-center">Our Work</Link>
-              <Link href="#contact" className="hover:text-orange transition-colors min-h-[44px] flex items-center">Get a Quote</Link>
-            </div>
+
+          {/* Quick Links */}
+          <div>
+            <h3 className="text-sm font-bold text-white uppercase tracking-wider">
+              Explore
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm">
+              <li>
+                <Link href="#services" className="hover:text-brand transition-colors">
+                  Services
+                </Link>
+              </li>
+              <li>
+                <Link href="#packages" className="hover:text-brand transition-colors">
+                  Construction Packages
+                </Link>
+              </li>
+              <li>
+                <Link href="#calculator" className="hover:text-brand transition-colors">
+                  Cost Calculator
+                </Link>
+              </li>
+              <li>
+                <Link href="#how-it-works" className="hover:text-brand transition-colors">
+                  How It Works
+                </Link>
+              </li>
+              <li>
+                <Link href="#projects" className="hover:text-brand transition-colors">
+                  Ambur Projects
+                </Link>
+              </li>
+            </ul>
           </div>
-          
-          <div className="flex flex-col items-center md:items-start text-center md:text-left space-y-6 md:col-span-2 lg:col-span-1">
-            <h4 className="text-white font-bold text-sm tracking-widest uppercase">Contact Us</h4>
-            <div className="space-y-4">
-              <p>Serving All over Chennai, Tirupathur & Vellore Districts</p>
-              <p className="text-xl md:text-2xl font-bold text-white">Ram: +91 81229 94071</p>
+
+          {/* Service Areas */}
+          <div>
+            <h3 className="text-sm font-bold text-white uppercase tracking-wider">
+              Locations Served
+            </h3>
+            <ul className="mt-4 space-y-2.5 text-sm text-slate-400">
+              <li className="flex items-center gap-2">
+                <MapPin className="h-3.5 w-3.5 text-brand flex-shrink-0" />
+                <span>Ambur (Head Office)</span>
+              </li>
+              <li>Vaniyambadi</li>
+              <li>Pernambut</li>
+              <li>Gudiyatham</li>
+              <li>Tirupathur &amp; Vellore District</li>
+            </ul>
+          </div>
+
+          {/* Founder & CEO Contact */}
+          <div>
+            <h3 className="text-sm font-bold text-white uppercase tracking-wider">
+              Founder &amp; CEO — Ram
+            </h3>
+            <div className="mt-4 space-y-3 text-sm">
+              <p className="text-slate-400">
+                Direct WhatsApp &amp; Project Enquiries:
+              </p>
+              <Link
+                href={getWhatsAppUrl(
+                  "Hello! I'd like to speak with the Founder & CEO of SR Builders Ambur."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 font-bold text-white hover:text-brand transition-colors"
+              >
+                <Phone className="h-4 w-4 text-brand" />
+                <span>{DISPLAY_PHONE}</span>
+              </Link>
+              <div>
+                <Link
+                  href={getWhatsAppUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-brand hover:bg-brand-hover text-white text-xs font-bold transition-colors mt-1"
+                >
+                  <MessageCircle className="h-4 w-4" />
+                  <span>Chat on WhatsApp</span>
+                </Link>
+              </div>
             </div>
           </div>
         </div>
-        
-        <div className="pt-8 border-t border-white/5 flex flex-col items-center justify-between gap-6 text-[10px] md:text-xs uppercase tracking-[0.2em] text-center md:text-left">
-          <p>© 2025 hive haven Interiors & Constructions. All rights reserved.</p>
-          <div className="flex gap-8">
-            <Link href="#" className="hover:text-white transition-colors min-h-[44px] flex items-center">Privacy Policy</Link>
-            <Link href="#" className="hover:text-white transition-colors min-h-[44px] flex items-center">Terms of Service</Link>
-          </div>
+
+        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <p>
+            © {new Date().getFullYear()} SR Builders Ambur. All rights reserved.
+          </p>
+          <p>Design + Build Turnkey Construction • Ambur, Tamil Nadu</p>
         </div>
       </div>
     </footer>

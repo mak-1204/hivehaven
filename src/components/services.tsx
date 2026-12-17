@@ -1,77 +1,121 @@
-import { ArrowRight } from "lucide-react";
-import { cn } from "@/lib/utils";
-import Image from "next/image";
+"use client";
+
+import Link from "next/link";
+import {
+  Building2,
+  Compass,
+  Home,
+  Layers,
+  PaintBucket,
+  Wrench,
+  ArrowUpRight,
+} from "lucide-react";
+import { getWhatsAppUrl } from "@/lib/contact";
 
 const services = [
   {
-    title: "Floor Tile Fitting",
-    description: "Flawless installation for living rooms, bedrooms, and halls with laser-level precision.",
-    image: "/Floor Tile Fitting.jpeg"
+    icon: Home,
+    title: "Independent Houses",
+    description:
+      "Custom G, G+1, and G+2 family homes engineered for Ambur's climate, plot dimensions, and Vastu principles.",
+    tag: "Most Popular",
   },
   {
-    title: "Wall Tile Fitting",
-    description: "Decorative and functional wall cladding that elevates the aesthetics of any room.",
-    image: "/Wall Tile Fitting.jpeg"
+    icon: Layers,
+    title: "Duplex & Luxury Villas",
+    description:
+      "Spacious multi-level residences with double-height living areas, modern elevations, and premium branded finishes.",
+    tag: "Custom Design",
   },
   {
-    title: "Bathroom Tiling",
-    description: "Waterproof, non-slip solutions for modern bathrooms and utility areas.",
-    image: "/bathroom-tiles-fitting-service.jpeg"
+    icon: Building2,
+    title: "Rental & Commercial Spaces",
+    description:
+      "High-ROI multi-unit rental apartments and commercial complexes designed for maximum space utilization.",
+    tag: "High ROI",
   },
   {
-    title: "Outdoor & Parking Tiles",
-    description: "Heavy-duty tiling designed to withstand weather and vehicle pressure.",
-    image: "/Outdoor & Parking Tiles.jpg"
+    icon: Compass,
+    title: "Architecture & 3D Elevations",
+    description:
+      "Complete 2D floor plans, structural drawings, MEP layouts, and photorealistic 3D exterior elevations before breaking ground.",
+    tag: "Included in Turnkey",
+  },
+  {
+    icon: Wrench,
+    title: "Turnkey & Cost-Plus Models",
+    description:
+      "Choose fixed-price turnkey packages or our transparent Cost-Plus model where you pay actual material & labor rates.",
+    tag: "Flexible",
+  },
+  {
+    icon: PaintBucket,
+    title: "Interiors, Tiling & Renovation",
+    description:
+      "Modular kitchens, wardrobes, precision floor & wall tiling, false ceilings, and complete home remodeling.",
+    tag: "End-to-End",
   },
 ];
 
 export function Services() {
   return (
-    <section id="services" className="py-20 lg:py-32 bg-offwhite">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
-        <div className="space-y-4 mb-12 lg:mb-16 text-center md:text-left">
-          <span className="text-orange font-bold text-xs md:text-sm tracking-widest uppercase">
-            What We Do
+    <section id="services" className="py-20 lg:py-24 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-2xl">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-brand">
+            Our Capabilities
           </span>
-          <h2 className="text-3xl md:text-4xl lg:text-6xl font-headline font-bold text-maroon">
-            Tile Fitting, Done Right
+          <h2 className="mt-2 text-3xl sm:text-4xl font-extrabold text-navy">
+            Complete Design + Build Services
           </h2>
+          <p className="mt-3 text-slate-600 text-base sm:text-lg">
+            One accountable partner across Ambur, Vellore, Pernambut,
+            Vaniyambadi &amp; Tirupathur—from soil testing and approvals to
+            structural execution and final handover.
+          </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {services.map((service) => (
-            <div
-              key={service.title}
-              className={cn(
-                "group relative bg-white border-t-4 border-orange shadow-sm transition-all duration-300 overflow-hidden",
-                "hover:bg-maroon hover:shadow-2xl"
-              )}
-            >
-              {/* Image Container */}
-              <div className="relative h-48 w-full overflow-hidden">
-                <Image
-                  src={service.image}
-                  alt={service.title}
-                  fill
-                  className="object-cover transition-transform duration-500 group-hover:scale-110"
-                />
-              </div>
-
-              <div className="p-8 space-y-4">
-                <h3 className="text-xl md:text-2xl font-headline font-bold text-maroon group-hover:text-white transition-colors">
-                  {service.title}
-                </h3>
-                <p className="text-sm md:text-base text-muted-foreground group-hover:text-white/70 transition-colors leading-relaxed">
-                  {service.description}
-                </p>
-                <div className="mt-8 flex justify-end">
-                  <div className="w-10 h-10 rounded-full border border-orange flex items-center justify-center text-orange group-hover:bg-orange group-hover:text-white transition-all">
-                    <ArrowRight className="h-5 w-5" />
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {services.map((service) => {
+            const Icon = service.icon;
+            return (
+              <div
+                key={service.title}
+                className="group rounded-2xl border border-slate-200 bg-white p-7 hover:border-brand/50 hover:shadow-lg transition-all duration-300 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between">
+                    <div className="h-12 w-12 rounded-xl bg-brand-light text-brand flex items-center justify-center group-hover:bg-brand group-hover:text-white transition-colors">
+                      <Icon className="h-6 w-6" />
+                    </div>
+                    <span className="text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-slate-100 text-navy">
+                      {service.tag}
+                    </span>
                   </div>
+                  <h3 className="mt-5 text-xl font-bold text-navy">
+                    {service.title}
+                  </h3>
+                  <p className="mt-2.5 text-sm text-slate-600 leading-relaxed">
+                    {service.description}
+                  </p>
+                </div>
+
+                <div className="mt-6 pt-4 border-t border-slate-100">
+                  <Link
+                    href={getWhatsAppUrl(
+                      `Hello SR Builders Ambur, I am interested in your ${service.title} service.`
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-sm font-bold text-navy group-hover:text-brand transition-colors"
+                  >
+                    <span>Discuss Requirement</span>
+                    <ArrowUpRight className="h-4 w-4" />
+                  </Link>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

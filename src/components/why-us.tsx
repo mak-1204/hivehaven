@@ -1,65 +1,90 @@
-import { CheckCircle2, ShieldCheck, Clock, Award, Users, Search } from "lucide-react";
+"use client";
+
+import {
+  BadgeIndianRupee,
+  Clock,
+  Eye,
+  HardHat,
+  ShieldCheck,
+  Sparkles,
+} from "lucide-react";
 
 const reasons = [
   {
-    icon: <Award className="h-6 w-6" />,
-    title: "Unmatched Quality",
-    description: "Every tile is placed with artistic care and technical precision using the best materials.",
+    icon: BadgeIndianRupee,
+    title: "Zero Hidden Costs",
+    description:
+      "Detailed Bill of Quantities (BOQ) locked before work starts. Every brand, grade, and square-foot rate is documented upfront.",
   },
   {
-    icon: <Clock className="h-6 w-6" />,
-    title: "Best Prices",
-    description: "We provide premium interior solutions at the most competitive low costs in the district.",
+    icon: Eye,
+    title: "100% Site Transparency",
+    description:
+      "Stage-wise photo & video updates on WhatsApp, open-book material bills on Cost-Plus, and full quality traceability.",
   },
   {
-    icon: <Search className="h-6 w-6" />,
-    title: "Free Site Visit",
-    description: "Initial consultation and measurements at no cost to you — no commitment needed.",
+    icon: HardHat,
+    title: "Dedicated Site Engineer",
+    description:
+      "Every Ambur project is supervised by a qualified civil engineer—not left to unmonitored sub-contractors.",
   },
   {
-    icon: <ShieldCheck className="h-6 w-6" />,
-    title: "Clean Execution",
-    description: "Minimal disturbance and thorough cleaning after work is completed.",
+    icon: Clock,
+    title: "On-Time Delivery Guarantee",
+    description:
+      "Structured milestone scheduling ensures your home is delivered on the promised handover date.",
   },
   {
-    icon: <Users className="h-6 w-6" />,
-    title: "Local Experts",
-    description: "Deeply rooted in Chennai, Tirupathur & Vellore with over 5 years of local trust.",
+    icon: Sparkles,
+    title: "400+ Quality Checkpoints",
+    description:
+      "From foundation curing and steel binding to waterproofing and laser-leveled tiling, we verify every detail.",
   },
   {
-    icon: <CheckCircle2 className="h-6 w-6" />,
-    title: "50+ Happy Families",
-    description: "A growing legacy of satisfied homeowners who value quality and affordability.",
+    icon: ShieldCheck,
+    title: "10-Year Structural Warranty",
+    description:
+      "Built with seismic-resistant Fe-550 TMT steel and 53-grade cement, backed by a 10-year structural warranty.",
   },
 ];
 
 export function WhyUs() {
   return (
-    <section id="why-us" className="py-20 lg:py-32 bg-offwhite">
-      <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
-        <div className="flex flex-col items-center text-center space-y-4 mb-12 lg:mb-16">
-          <span className="text-orange font-bold text-xs md:text-sm tracking-widest uppercase">
-            Why hive haven
+    <section id="why-us" className="py-20 lg:py-24 bg-navy text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-2xl">
+          <span className="text-xs font-bold uppercase tracking-[0.2em] text-brand">
+            The SR Builders Advantage
           </span>
-          <h2 className="text-3xl md:text-4xl lg:text-6xl font-headline font-bold text-maroon max-w-2xl">
-            Built on Trust, Finished with Pride
+          <h2 className="mt-2 text-3xl sm:text-4xl font-extrabold text-white">
+            Why Families Across Our Region Trust Us
           </h2>
+          <p className="mt-3 text-slate-300 text-base sm:text-lg">
+            Serving Ambur, Vellore, Pernambut, Vaniyambadi &amp; Tirupathur with
+            engineered precision and honest accountability.
+          </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 lg:gap-x-12 gap-y-12 lg:gap-y-16">
-          {reasons.map((reason) => (
-            <div key={reason.title} className="flex gap-4 md:gap-6">
-              <div className="flex-shrink-0 w-10 h-10 md:w-12 md:h-12 bg-white rounded-lg shadow-sm border border-orange/10 flex items-center justify-center text-orange">
-                {reason.icon}
-              </div>
-              <div className="space-y-1 md:space-y-2">
-                <h3 className="text-lg md:text-xl font-bold text-maroon">{reason.title}</h3>
-                <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                  {reason.description}
+        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {reasons.map((item) => {
+            const Icon = item.icon;
+            return (
+              <div
+                key={item.title}
+                className="rounded-2xl bg-navy-light/50 border border-white/10 p-7 hover:border-brand/60 transition-colors"
+              >
+                <div className="h-11 w-11 rounded-xl bg-brand/15 text-brand flex items-center justify-center">
+                  <Icon className="h-5 w-5" />
+                </div>
+                <h3 className="mt-5 text-lg font-bold text-white">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-sm text-slate-300 leading-relaxed">
+                  {item.description}
                 </p>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>
