@@ -13,6 +13,7 @@ import { FAQ } from "@/components/faq";
 import { ContactCTA } from "@/components/contact-cta";
 import { Footer } from "@/components/footer";
 import { WhatsAppButton } from "@/components/whatsapp-button";
+import { EnquiryPopup } from "@/components/enquiry-popup";
 
 export default function Home() {
   return (
@@ -32,6 +33,7 @@ export default function Home() {
       <ContactCTA />
       <Footer />
       <WhatsAppButton />
+      <EnquiryPopup />
     </main>
   );
 }

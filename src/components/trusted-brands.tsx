@@ -32,11 +32,11 @@ export function TrustedBrands() {
         </p>
 
         <div className="mt-8 space-y-6">
-          <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-6">
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:flex lg:flex-wrap items-center justify-items-center justify-center gap-x-6 sm:gap-x-10 gap-y-5">
             {row1.map((brand) => (
               <div
                 key={brand.name}
-                className="relative h-10 w-24 sm:w-28 grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
+                className="relative h-9 sm:h-10 w-24 sm:w-28 grayscale opacity-80 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
               >
                 <Image
                   src={brand.src}
@@ -49,7 +49,7 @@ export function TrustedBrands() {
             ))}
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-x-10 gap-y-6">
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:flex lg:flex-wrap items-center justify-items-center justify-center gap-x-6 sm:gap-x-10 gap-y-5">
             {row2.map((brand) => (
               <div
                 key={brand.name}

@@ -85,7 +85,7 @@ export function FounderSection() {
               <Button
                 asChild
                 size="lg"
-                className="bg-brand hover:bg-brand-hover text-white font-bold px-8 py-6 rounded-xl text-base shadow-md shadow-brand/20"
+                className="w-full sm:w-auto bg-brand hover:bg-brand-hover text-white font-bold px-6 sm:px-8 py-6 rounded-xl text-sm sm:text-base shadow-md shadow-brand/20"
               >
                 <Link
                   href={getWhatsAppUrl(

@@ -33,16 +33,22 @@ export function Navbar() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
       {/* Top Announcement Bar (Buildhood-style) */}
-      <div className="bg-brand text-white text-xs font-semibold py-2 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto flex items-center justify-between">
-          <span>Up to 10 years structure warranty • Ambur • Vellore • Pernambut • Vaniyambadi • Tirupathur</span>
+      <div className="bg-brand text-white text-[11px] sm:text-xs font-semibold py-1.5 sm:py-2 px-3 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto flex items-center justify-between gap-2">
+          <span className="truncate">
+            Up to 10 yrs warranty
+            <span className="hidden md:inline">
+              {" "}
+              • Ambur • Vellore • Pernambut • Vaniyambadi • Tirupathur
+            </span>
+          </span>
           <Link
             href={getWhatsAppUrl(
               "Hello SR Builders Ambur, I'd like to speak with the Founder & CEO."
             )}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1.5 hover:underline font-bold"
+            className="inline-flex items-center gap-1.5 hover:underline font-bold flex-shrink-0"
           >
             <Phone className="h-3.5 w-3.5" />
             <span>{DISPLAY_PHONE}</span>
@@ -58,8 +64,8 @@ export function Navbar() {
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          <Link href="#home" className="flex items-center gap-3">
-            <div className="relative h-14 w-16 sm:h-16 sm:w-20 flex-shrink-0">
+          <Link href="#home" className="flex items-center gap-2.5 sm:gap-3 min-w-0">
+            <div className="relative h-12 w-14 sm:h-16 sm:w-20 flex-shrink-0">
               <Image
                 src="/SR%20Builders%20logo%20transparent.png"
                 alt="SR Builders Logo"
@@ -68,11 +74,11 @@ export function Navbar() {
                 priority
               />
             </div>
-            <div className="flex flex-col">
-              <span className="text-lg sm:text-xl font-extrabold text-navy leading-none tracking-tight">
+            <div className="flex flex-col min-w-0">
+              <span className="text-base sm:text-xl font-extrabold text-navy leading-none tracking-tight">
                 SR BUILDERS
               </span>
-              <span className="text-[10px] sm:text-[11px] font-bold text-brand uppercase tracking-[0.14em] mt-1">
+              <span className="text-[9px] sm:text-[11px] font-bold text-brand uppercase tracking-[0.08em] sm:tracking-[0.14em] mt-1 truncate">
                 Tirupathur | Vellore | Ambur
               </span>
             </div>

@@ -78,42 +78,44 @@ export function Hero() {
             </p>
 
             {/* 3 Action Buttons */}
-            <div className="flex flex-wrap items-center gap-3 pt-1">
+            <div className="grid grid-cols-1 sm:flex sm:flex-wrap items-center gap-3 pt-1">
               <Button
                 asChild
-                className="bg-brand hover:bg-brand-hover text-white font-bold px-6 py-5 rounded-md text-sm shadow-lg"
+                className="bg-brand hover:bg-brand-hover text-white font-bold px-6 py-5 rounded-md text-sm shadow-lg w-full sm:w-auto"
               >
-                <Link href="#packages" className="inline-flex items-center gap-2">
+                <Link href="#packages" className="inline-flex items-center justify-center gap-2">
                   <span>View Packages</span>
                   <ArrowRight className="h-4 w-4" />
                 </Link>
               </Button>
 
-              <Button
-                asChild
-                variant="outline"
-                className="bg-white/10 hover:bg-white/20 text-white border-white/25 font-semibold px-6 py-5 rounded-md text-sm backdrop-blur-sm"
-              >
-                <Link href="#projects">Our Projects</Link>
-              </Button>
-
-              <Button
-                asChild
-                variant="outline"
-                className="bg-white/10 hover:bg-white/20 text-white border-white/25 font-semibold px-6 py-5 rounded-md text-sm backdrop-blur-sm"
-              >
-                <Link
-                  href={getWhatsAppUrl(
-                    "Hello SR Builders Ambur, I'd like to speak with the Founder & CEO (8122994071)."
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2"
+              <div className="grid grid-cols-2 sm:flex gap-3">
+                <Button
+                  asChild
+                  variant="outline"
+                  className="bg-white/10 hover:bg-white/20 text-white border-white/25 font-semibold px-4 sm:px-6 py-5 rounded-md text-sm backdrop-blur-sm"
                 >
-                  <Phone className="h-4 w-4 text-brand" />
-                  <span>WhatsApp CEO</span>
-                </Link>
-              </Button>
+                  <Link href="#projects" className="text-center">Our Projects</Link>
+                </Button>
+
+                <Button
+                  asChild
+                  variant="outline"
+                  className="bg-white/10 hover:bg-white/20 text-white border-white/25 font-semibold px-4 sm:px-6 py-5 rounded-md text-sm backdrop-blur-sm"
+                >
+                  <Link
+                    href={getWhatsAppUrl(
+                      "Hello SR Builders Ambur, I'd like to speak with the Founder & CEO (8122994071)."
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2"
+                  >
+                    <Phone className="h-4 w-4 text-brand flex-shrink-0" />
+                    <span>WhatsApp CEO</span>
+                  </Link>
+                </Button>
+              </div>
             </div>
 
             {/* 4-Column Frosted Stats Bar */}
@@ -121,8 +123,10 @@ export function Hero() {
               {stats.map((stat, idx) => (
                 <div
                   key={stat.label}
-                  className={`px-4 py-4 text-center ${
-                    idx !== stats.length - 1 ? "border-r border-white/10" : ""
+                  className={`px-3 sm:px-4 py-3.5 sm:py-4 text-center ${
+                    idx < 2 ? "border-b sm:border-b-0 border-white/10" : ""
+                  } ${
+                    idx % 2 === 0 ? "border-r border-white/10" : "sm:border-r sm:last:border-r-0 border-white/10"
                   }`}
                 >
                   <div className="text-xl sm:text-2xl font-extrabold text-brand">
@@ -137,7 +141,7 @@ export function Hero() {
           </div>
 
           {/* Right Frosted Glass Quote Card */}
-          <div className="lg:col-span-5 flex lg:justify-end">
+          <div className="lg:col-span-5 flex justify-center lg:justify-end">
             <div className="w-full max-w-md rounded-2xl bg-navy-dark/70 backdrop-blur-xl border border-white/20 p-6 sm:p-7 shadow-2xl">
               <h2 className="text-xl font-extrabold text-white">
                 Get a free Quote in just 1 hour

@@ -166,7 +166,7 @@ export function Packages() {
         </div>
 
         {/* Package Grid */}
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+        <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
           {PACKAGE_TIERS.map((pkg) => (
             <div
               key={pkg.id}
